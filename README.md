@@ -83,4 +83,4 @@ Buka http://127.0.0.1:8000
 | Nama | NIM |
 |------|-----|
 | RIFKI RIAN PRATAMA | 10124133 |
-| (isi) | (isi) |
+| DZAKI ANDRA RAMADHAN | 10124121 |
