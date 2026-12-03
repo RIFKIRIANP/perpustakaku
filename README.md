@@ -24,29 +24,24 @@ dilacak keterlambatannya.
 Laravel 11/12, PHP 8.2+, MySQL, Blade, Bootstrap 5 (CDN), Eloquent ORM.
 
 ## Cara Menjalankan
-Repository ini berisi file aplikasi yang ditimpakan ke proyek Laravel baru.
+## Cara Menjalankan
 
 ```bash
-# 1. Buat proyek Laravel baru
-composer create-project laravel/laravel pustakaku
-cd pustakaku
-
-# 2. Salin isi repository ini (folder app, database, resources, routes)
-#    ke dalam proyek tersebut dan timpa file yang sudah ada.
-
-# 3. Siapkan environment
+git clone https://github.com/RIFKIRIANP/perpustakaku.git
+cd perpustakaku
+composer install
 cp .env.example .env
 php artisan key:generate
-#    Edit .env : DB_CONNECTION=mysql, DB_DATABASE=db_perpustakaan,
-#                DB_USERNAME=root, DB_PASSWORD=(sesuai MySQL Anda)
-#    Buat database kosong bernama db_perpustakaan lewat phpMyAdmin/MySQL client.
+```
 
-# 4. Migrasi tabel + data awal
+Buat database kosong bernama `db_perpustakaan` di MySQL, lalu edit file `.env`:
+`DB_CONNECTION=mysql`, `DB_DATABASE=db_perpustakaan`, `DB_USERNAME` dan `DB_PASSWORD` sesuai komputer masing-masing.
+
+```bash
 php artisan migrate --seed
-
-# 5. Jalankan
 php artisan serve
 ```
+
 Buka http://127.0.0.1:8000
 
 ### Akun Demo (dari seeder)
